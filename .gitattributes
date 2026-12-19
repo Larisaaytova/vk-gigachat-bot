@@ -1,0 +1,4 @@
+# Keep the repository language stats focused on the Python source.
+*.py linguist-language=Python
+*.bat linguist-documentation
+*.md linguist-documentation
